@@ -11,6 +11,7 @@ for (const slug of ['pipwire', 'sollaus']) {
   for (const [k, t] of Object.entries(site.templates)) fs.writeFileSync(path.join(out, 'templates', k + '.json'), JSON.stringify(t, null, 1));
   fs.copyFileSync(path.join(src, 'widgets.php'), path.join(out, 'widgets/widgets.php'));
   fs.copyFileSync(path.join(root, 'node_modules', site.brand.fontSrc), path.join(out, 'assets/font.woff2'));
+  fs.copyFileSync(path.join(src, 'icon.svg'), path.join(out, 'assets/icon.svg'));
   await esbuild.build({ entryPoints: [path.join(src, 'site.js')], bundle: true, minify: true, format: 'iife', target: 'es2020', outfile: path.join(out, 'assets/site.js'), nodePaths: [path.join(root, 'node_modules')] });
   await esbuild.build({ entryPoints: [path.join(src, 'site.css')], minify: true, outfile: path.join(out, 'assets/site.css'), external: ['*.woff2'], bundle: true });
   console.log(slug, 'built', (fs.statSync(path.join(out, 'assets/site.js')).size / 1024 | 0) + ' KB js');

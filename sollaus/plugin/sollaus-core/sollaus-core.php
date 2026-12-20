@@ -46,6 +46,7 @@ add_action( 'wp_head', function () {
 	echo '<link rel="preload" href="' . esc_url( SOLLAUS_URL . 'assets/font.woff2' ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	echo '<meta name="description" content="' . esc_attr( 'Seven glass cabins on an Arctic fjord, open only while the sun is gone. A concept site built with Elementor.' ) . '">' . "\n";
 	echo '<meta name="theme-color" content="#1B2350">' . "\n";
+	echo '<link rel="icon" type="image/svg+xml" href="' . esc_url( SOLLAUS_URL . 'assets/icon.svg' ) . '">' . "\n";
 }, 2 );
 add_filter( 'show_admin_bar', function ( $s ) { return isset( $_GET['clean'] ) ? false : $s; } ); // phpcs:ignore WordPress.Security.NonceVerification
 

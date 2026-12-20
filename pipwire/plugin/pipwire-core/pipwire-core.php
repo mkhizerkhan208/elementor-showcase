@@ -46,6 +46,7 @@ add_action( 'wp_head', function () {
 	echo '<link rel="preload" href="' . esc_url( PIPWIRE_URL . 'assets/font.woff2' ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	echo '<meta name="description" content="' . esc_attr( 'Windows servers for forex traders, hosted in the same metro area as the broker. A concept site built with Elementor.' ) . '">' . "\n";
 	echo '<meta name="theme-color" content="#F7BFA9">' . "\n";
+	echo '<link rel="icon" type="image/svg+xml" href="' . esc_url( PIPWIRE_URL . 'assets/icon.svg' ) . '">' . "\n";
 }, 2 );
 add_filter( 'show_admin_bar', function ( $s ) { return isset( $_GET['clean'] ) ? false : $s; } ); // phpcs:ignore WordPress.Security.NonceVerification
 

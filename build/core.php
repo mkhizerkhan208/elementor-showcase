@@ -46,6 +46,7 @@ add_action( 'wp_head', function () {
 	echo '<link rel="preload" href="' . esc_url( __UP___URL . 'assets/__FONTFILE__' ) . '" as="font" type="font/woff2" crossorigin>' . "\n";
 	echo '<meta name="description" content="' . esc_attr( '__DESC__' ) . '">' . "\n";
 	echo '<meta name="theme-color" content="__THEME__">' . "\n";
+	echo '<link rel="icon" type="image/svg+xml" href="' . esc_url( __UP___URL . 'assets/icon.svg' ) . '">' . "\n";
 }, 2 );
 add_filter( 'show_admin_bar', function ( $s ) { return isset( $_GET['clean'] ) ? false : $s; } ); // phpcs:ignore WordPress.Security.NonceVerification
 
