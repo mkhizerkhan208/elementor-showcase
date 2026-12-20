@@ -1,0 +1,8 @@
+node_modules/
+vendor/
+static-demo/*/public/
+.wrangler/
+# one-off patch scripts
+build/p[0-9]*.mjs
+build/hitch.mjs
+build/kp9.mjs

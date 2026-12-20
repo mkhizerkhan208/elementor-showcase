@@ -1,0 +1,114 @@
+{
+ "version": "0.4",
+ "title": "Sollaus header",
+ "type": "container",
+ "content": [
+  {
+   "id": "3752412",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "1.2rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "1.2rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "header",
+    "css_classes": "top",
+    "flex_direction": "row",
+    "flex_direction_mobile": "row",
+    "flex_align_items": "center",
+    "flex_justify_content": "space-between"
+   },
+   "elements": [
+    {
+     "id": "a729ba2",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "<a href=\"#main\">Sollaus</a>",
+      "header_size": "div",
+      "_css_classes": "logo",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=third"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "bd65d2a",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "0",
+       "column": "30",
+       "unit": "px",
+       "isLinked": false
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "html_tag": "nav",
+      "css_classes": "nav",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_align_items": "center"
+     },
+     "elements": [
+      {
+       "id": "f5ddbde",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p><a href=\"#cabin\">The cabin</a><a href=\"#aurora\">Aurora</a><a href=\"#days\">Days</a></p>",
+        "_css_classes": "links",
+        "__globals__": {
+         "text_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "8f1a39a",
+       "elType": "widget",
+       "widgetType": "button",
+       "isInner": false,
+       "settings": {
+        "text": "Ask for dates",
+        "link": {
+         "url": "#stay",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "_css_classes": "cta"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "page_settings": []
+}

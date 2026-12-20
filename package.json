@@ -1,0 +1,14 @@
+{
+  "name": "elementor-showcase",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/geologica": "^5.3.1",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.187.0"
+  },
+  "description": "Two concept sites built with free Elementor and custom widgets",
+  "license": "GPL-2.0-or-later"
+}

@@ -1,0 +1,163 @@
+{
+ "system_colors": [
+  {
+   "_id": "primary",
+   "title": "Ink",
+   "color": "#12142B"
+  },
+  {
+   "_id": "secondary",
+   "title": "Cobalt",
+   "color": "#1C33F5"
+  },
+  {
+   "_id": "text",
+   "title": "Body ink",
+   "color": "#2A2C44"
+  },
+  {
+   "_id": "accent",
+   "title": "Tape yellow",
+   "color": "#FFD43A"
+  }
+ ],
+ "custom_colors": [
+  {
+   "_id": "salmon",
+   "title": "Salmon paper",
+   "color": "#F7BFA9"
+  },
+  {
+   "_id": "slip",
+   "title": "Slip white",
+   "color": "#FFF4EE"
+  },
+  {
+   "_id": "mist",
+   "title": "Text on cobalt",
+   "color": "#D5DAFF"
+  }
+ ],
+ "system_typography": [
+  {
+   "_id": "primary",
+   "title": "Display",
+   "typography_typography": "custom",
+   "typography_font_family": "Schibsted Grotesk",
+   "typography_font_size": {
+    "unit": "custom",
+    "size": "clamp(3.9rem, min(11vw, 22vh), 12rem)",
+    "sizes": []
+   },
+   "typography_font_weight": "800",
+   "typography_line_height": {
+    "unit": "em",
+    "size": 0.82,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "em",
+    "size": -0.055,
+    "sizes": []
+   }
+  },
+  {
+   "_id": "secondary",
+   "title": "Section title",
+   "typography_typography": "custom",
+   "typography_font_family": "Schibsted Grotesk",
+   "typography_font_size": {
+    "unit": "custom",
+    "size": "clamp(2.5rem, 6.2vw, 6.2rem)",
+    "sizes": []
+   },
+   "typography_font_weight": "800",
+   "typography_line_height": {
+    "unit": "em",
+    "size": 0.92,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "em",
+    "size": -0.042,
+    "sizes": []
+   }
+  },
+  {
+   "_id": "text",
+   "title": "Body",
+   "typography_typography": "custom",
+   "typography_font_family": "Schibsted Grotesk",
+   "typography_font_size": {
+    "unit": "custom",
+    "size": "clamp(1.05rem, 1.25vw, 1.25rem)",
+    "sizes": []
+   },
+   "typography_font_weight": "400",
+   "typography_line_height": {
+    "unit": "em",
+    "size": 1.5,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "em",
+    "size": 0,
+    "sizes": []
+   }
+  },
+  {
+   "_id": "accent",
+   "title": "Label",
+   "typography_typography": "custom",
+   "typography_font_family": "Schibsted Grotesk",
+   "typography_font_size": {
+    "unit": "custom",
+    "size": "1rem",
+    "sizes": []
+   },
+   "typography_font_weight": "600",
+   "typography_line_height": {
+    "unit": "em",
+    "size": 1.3,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "em",
+    "size": 0,
+    "sizes": []
+   }
+  }
+ ],
+ "custom_typography": [
+  {
+   "_id": "third",
+   "title": "Small title",
+   "typography_typography": "custom",
+   "typography_font_family": "Schibsted Grotesk",
+   "typography_font_size": {
+    "unit": "custom",
+    "size": "clamp(1.35rem, 1.9vw, 1.9rem)",
+    "sizes": []
+   },
+   "typography_font_weight": "700",
+   "typography_line_height": {
+    "unit": "em",
+    "size": 1.12,
+    "sizes": []
+   },
+   "typography_letter_spacing": {
+    "unit": "em",
+    "size": -0.02,
+    "sizes": []
+   }
+  }
+ ],
+ "body_background_background": "classic",
+ "body_background_color": "#F7BFA9",
+ "container_width": {
+  "unit": "px",
+  "size": 1360,
+  "sizes": []
+ },
+ "default_generic_fonts": "Arial, sans-serif"
+}

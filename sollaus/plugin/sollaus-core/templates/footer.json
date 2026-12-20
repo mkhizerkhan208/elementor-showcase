@@ -1,0 +1,69 @@
+{
+ "version": "0.4",
+ "title": "Sollaus footer",
+ "type": "container",
+ "content": [
+  {
+   "id": "1e8a840",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "20",
+     "column": "40",
+     "unit": "px",
+     "isLinked": false
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "3rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "2rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "footer",
+    "css_classes": "foot",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_justify_content": "space-between",
+    "flex_align_items": "flex-end",
+    "flex_align_items_mobile": "flex-start"
+   },
+   "elements": [
+    {
+     "id": "f11c8e9",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>Sollaus is a concept site, designed and built with Elementor by <a href=\"https://axelinksystems.com/work\">Axelink Systems</a>. The cabins are not real. The polar night is.</p>",
+      "_css_classes": "foot-note",
+      "__globals__": {
+       "text_color": "globals/colors?id=night",
+       "typography_typography": "globals/typography?id=text"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "ae4a58d",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p><a href=\"#top\">Back to 15:00</a></p>",
+      "_css_classes": "links",
+      "__globals__": {
+       "text_color": "globals/colors?id=night",
+       "typography_typography": "globals/typography?id=text"
+      }
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": []
+}

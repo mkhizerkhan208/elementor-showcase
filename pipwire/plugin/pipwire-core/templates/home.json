@@ -1,0 +1,875 @@
+{
+ "version": "0.4",
+ "title": "Home",
+ "type": "page",
+ "content": [
+  {
+   "id": "32db5b9",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "clamp(5.6rem, 12vh, 8rem)",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "1.2rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hero",
+    "_element_id": "top",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=salmon"
+    }
+   },
+   "elements": [
+    {
+     "id": "9972fb9",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Your order<br>is late.",
+      "header_size": "h1",
+      "_css_classes": "mega",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=primary"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "d3be2a3",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>A trade sent from home runs through thousands of kilometres of glass before your broker sees it. We keep your terminal in the same town as the broker.</p>",
+      "_css_classes": "lede",
+      "__globals__": {
+       "text_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=text"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "f426ad0",
+     "elType": "widget",
+     "widgetType": "pip-race",
+     "isInner": false,
+     "settings": {
+      "city": "losangeles",
+      "venue": "newyork",
+      "slow": {
+       "unit": "px",
+       "size": 26,
+       "sizes": []
+      },
+      "route": {
+       "unit": "px",
+       "size": 1.5,
+       "sizes": []
+      },
+      "lastmile": {
+       "unit": "px",
+       "size": 8,
+       "sizes": []
+      },
+      "ours": {
+       "unit": "px",
+       "size": 0.8,
+       "sizes": []
+      }
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "cfaf131",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "tape",
+    "_element_id": "distance",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=accent"
+    }
+   },
+   "elements": [
+    {
+     "id": "247f96c",
+     "elType": "widget",
+     "widgetType": "pip-ruler",
+     "isInner": false,
+     "settings": {
+      "title": "Scroll through 80 milliseconds.",
+      "max": 80,
+      "marks": [
+       {
+        "_id": "10451fe",
+        "ms": 0.8,
+        "label": "0.8 ms",
+        "note": "Pipwire, in the same metro as the broker. Already there."
+       },
+       {
+        "_id": "f948183",
+        "ms": 9,
+        "label": "9 ms",
+        "note": "A cloud server one state away."
+       },
+       {
+        "_id": "12222bf",
+        "ms": 21,
+        "label": "21 ms",
+        "note": "Home fibre, in the same city as the broker."
+       },
+       {
+        "_id": "1242b5d",
+        "ms": 34,
+        "label": "34 ms",
+        "note": "Still scrolling? So is your order."
+       },
+       {
+        "_id": "3558389",
+        "ms": 52,
+        "label": "52 ms",
+        "note": "A phone on a good 5G signal."
+       },
+       {
+        "_id": "67e11fc",
+        "ms": 78,
+        "label": "78 ms",
+        "note": "Home fibre, across the Atlantic. The broker has it now."
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "a79ebcb",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "server",
+    "_element_id": "server",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=secondary"
+    }
+   },
+   "elements": [
+    {
+     "id": "4fd86fd",
+     "elType": "widget",
+     "widgetType": "pip-rack",
+     "isInner": false,
+     "settings": {
+      "steps": [
+       {
+        "_id": "be930d0",
+        "part": "lid",
+        "title": "This is where your terminal lives.",
+        "text": "One rack unit, 4.4 centimetres tall. Keep scrolling and the lid comes off."
+       },
+       {
+        "_id": "dd3c506",
+        "part": "cpu",
+        "title": "Cores nobody else is using.",
+        "text": "Your vCPUs are pinned to you. A neighbour running a heavy backtest does not slow your terminal down."
+       },
+       {
+        "_id": "01c9544",
+        "part": "drives",
+        "title": "Every write goes to two drives.",
+        "text": "NVMe in mirrored pairs. If one fails, the other keeps going while we swap it."
+       },
+       {
+        "_id": "275927a",
+        "part": "power",
+        "title": "Two power supplies, two circuits.",
+        "text": "Either one can carry the machine alone, so maintenance does not need a restart."
+       },
+       {
+        "_id": "0142cce",
+        "part": "nic",
+        "title": "And a short cable to your broker.",
+        "text": "Two network ports on separate switches. The last stretch is measured in metres."
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "da879c1",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "clamp(5rem, 11vw, 10rem)",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "clamp(5rem, 11vw, 10rem)",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hours",
+    "_element_id": "hours",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=slip"
+    }
+   },
+   "elements": [
+    {
+     "id": "0353379",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "28",
+       "column": "60",
+       "unit": "px",
+       "isLinked": false
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "split",
+      "flex_direction": "row",
+      "flex_direction_tablet": "column",
+      "flex_align_items": "flex-end",
+      "flex_align_items_tablet": "flex-start",
+      "flex_justify_content": "space-between"
+     },
+     "elements": [
+      {
+       "id": "73f32d4",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Markets sleep on weekends. Servers do not.",
+        "header_size": "h2",
+        "_css_classes": "wide",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=secondary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "16f34ba",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>Pick the rack closest to your broker. The strip shows which sessions are open right now, in your own time.</p>",
+        "_css_classes": "side",
+        "__globals__": {
+         "text_color": "globals/colors?id=text",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "07f7029",
+     "elType": "widget",
+     "widgetType": "pip-sessions",
+     "isInner": false,
+     "settings": {
+      "racks": [
+       {
+        "_id": "a54990a",
+        "city": "Secaucus, New Jersey",
+        "tz": "America/New_York",
+        "session": "New York"
+       },
+       {
+        "_id": "16a5b5c",
+        "city": "Slough, near London",
+        "tz": "Europe/London",
+        "session": "London"
+       },
+       {
+        "_id": "e9929d3",
+        "city": "Tokyo",
+        "tz": "Asia/Tokyo",
+        "session": "Tokyo"
+       },
+       {
+        "_id": "5789f53",
+        "city": "Sydney",
+        "tz": "Australia/Sydney",
+        "session": "Sydney"
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "9a244af",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "clamp(5rem, 11vw, 10rem)",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "clamp(5rem, 11vw, 10rem)",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "plans",
+    "_element_id": "plans",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=salmon"
+    }
+   },
+   "elements": [
+    {
+     "id": "02505a5",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Pick a slip.",
+      "header_size": "h2",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=secondary"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "7d4da9e",
+     "elType": "widget",
+     "widgetType": "pip-sizer",
+     "isInner": false,
+     "settings": {
+      "label": "How many terminals do you run?",
+      "value": 3,
+      "max": 20
+     },
+     "elements": []
+    },
+    {
+     "id": "9d359d4",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "0",
+       "column": "0",
+       "unit": "px",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "slips",
+      "container_type": "grid",
+      "grid_columns_grid": {
+       "unit": "fr",
+       "size": 3,
+       "sizes": []
+      },
+      "grid_columns_grid_tablet": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_columns_grid_mobile": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_rows_grid": {
+       "unit": "fr",
+       "size": 1,
+       "sizes": []
+      },
+      "grid_gaps": {
+       "row": "22",
+       "column": "22",
+       "unit": "px",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "22ec059",
+       "elType": "widget",
+       "widgetType": "pip-slip",
+       "isInner": false,
+       "settings": {
+        "name": "Single",
+        "tone": "white",
+        "price": "29",
+        "from": 1,
+        "to": 3,
+        "specs": "2 pinned vCPU\n4 GB memory\n60 GB mirrored NVMe\nWindows Server included",
+        "button": "Ask about Single",
+        "link": {
+         "url": "#contact",
+         "is_external": "",
+         "nofollow": ""
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "7cb2cbe",
+       "elType": "widget",
+       "widgetType": "pip-slip",
+       "isInner": false,
+       "settings": {
+        "name": "Desk",
+        "tone": "yellow",
+        "price": "59",
+        "from": 4,
+        "to": 8,
+        "specs": "4 pinned vCPU\n8 GB memory\n120 GB mirrored NVMe\nWindows Server included\nDaily backup, kept 7 days",
+        "button": "Ask about Desk",
+        "link": {
+         "url": "#contact",
+         "is_external": "",
+         "nofollow": ""
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "3e7389b",
+       "elType": "widget",
+       "widgetType": "pip-slip",
+       "isInner": false,
+       "settings": {
+        "name": "Floor",
+        "tone": "blue",
+        "price": "119",
+        "from": 9,
+        "to": 20,
+        "specs": "8 pinned vCPU\n16 GB memory\n240 GB mirrored NVMe\nWindows Server included\nDaily backup, kept 30 days\nSecond location on standby",
+        "button": "Ask about Floor",
+        "link": {
+         "url": "#contact",
+         "is_external": "",
+         "nofollow": ""
+        }
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "f78a639",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<p>Concept prices, billed monthly. No setup fee.</p>",
+      "_css_classes": "fine",
+      "__globals__": {
+       "text_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=text"
+      }
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "51e3f36",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "clamp(5rem, 10vw, 9rem)",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "clamp(5rem, 10vw, 9rem)",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "compare",
+    "_element_id": "compare",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=primary"
+    }
+   },
+   "elements": [
+    {
+     "id": "34630ed",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Same strategy, three places to run it.",
+      "header_size": "h2",
+      "_css_classes": "wide",
+      "__globals__": {
+       "title_color": "globals/colors?id=salmon",
+       "typography_typography": "globals/typography?id=secondary"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "c9ace27",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "isInner": false,
+     "settings": {
+      "editor": "<div class=\"tbl\" tabindex=\"0\" role=\"region\" aria-label=\"Comparison table\"><table><thead><tr><th scope=\"col\"><span class=\"sr\">Question</span></th><th scope=\"col\">Laptop at home</th><th scope=\"col\">General cloud server</th><th scope=\"col\">Pipwire</th></tr></thead><tbody>\n<tr><th scope=\"row\">Round trip to the broker</th><td>20 to 250 ms</td><td>2 to 40 ms</td><td>Under 1 ms in the same metro</td></tr>\n<tr><th scope=\"row\">Your power goes out</th><td>Open trades are on their own</td><td>Keeps running</td><td>Keeps running</td></tr>\n<tr><th scope=\"row\">Windows restarts itself</th><td>Often mid-session</td><td>You schedule it</td><td>Weekends only, with notice</td></tr>\n<tr><th scope=\"row\">Someone who knows MetaTrader</th><td>You</td><td>Rarely</td><td>On every shift</td></tr>\n<tr><th scope=\"row\">Setup</th><td>None</td><td>A few hours</td><td>We move your terminal for you</td></tr></tbody></table></div>",
+      "_css_classes": "compare-table",
+      "__globals__": {
+       "text_color": "globals/colors?id=salmon",
+       "typography_typography": "globals/typography?id=text"
+      }
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "deedc61",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "clamp(5rem, 11vw, 10rem)",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "clamp(5rem, 11vw, 10rem)",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "faq",
+    "_element_id": "faq",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=slip"
+    }
+   },
+   "elements": [
+    {
+     "id": "7958e6f",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "36",
+       "column": "70",
+       "unit": "px",
+       "isLinked": false
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "split",
+      "flex_direction": "row",
+      "flex_direction_tablet": "column",
+      "flex_align_items": "flex-start"
+     },
+     "elements": [
+      {
+       "id": "603e817",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Fair questions.",
+        "header_size": "h2",
+        "_css_classes": "narrow",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=secondary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "f042f16",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "isInner": false,
+       "settings": {
+        "_css_classes": "acc",
+        "tabs": [
+         {
+          "_id": "92daf5a",
+          "tab_title": "Will this make me a better trader?",
+          "tab_content": "<p>No. It removes delay and downtime. Your strategy still does the work, and trading still carries risk.</p>"
+         },
+         {
+          "_id": "16b33a0",
+          "tab_title": "Which platforms can I run?",
+          "tab_content": "<p>Anything that runs on Windows Server: MetaTrader 4 and 5, cTrader, NinjaTrader, or your own Python scripts.</p>"
+         },
+         {
+          "_id": "0be9476",
+          "tab_title": "How do I know which location to choose?",
+          "tab_content": "<p>Ask your broker where their trade server is hosted, or send us the server name from your terminal and we will look it up.</p>"
+         },
+         {
+          "_id": "d4f6670",
+          "tab_title": "Can I move my running robots across?",
+          "tab_content": "<p>Yes. Send us your profile folder. We copy the charts, presets and expert advisors, then you check everything before switching over.</p>"
+         },
+         {
+          "_id": "58b07a9",
+          "tab_title": "What happens if I stop paying?",
+          "tab_content": "<p>We pause the server and keep your files for 14 days so you can copy them out.</p>"
+         }
+        ],
+        "title_html_tag": "h3",
+        "selected_icon": {
+         "value": "fas fa-plus",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-minus",
+         "library": "fa-solid"
+        }
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1363321",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "clamp(5rem, 11vw, 10rem)",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "clamp(5rem, 11vw, 10rem)",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "contact",
+    "_element_id": "contact",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=salmon"
+    }
+   },
+   "elements": [
+    {
+     "id": "aa95c39",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "40",
+       "column": "80",
+       "unit": "px",
+       "isLinked": false
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "split",
+      "flex_direction": "row",
+      "flex_direction_tablet": "column",
+      "flex_align_items": "flex-start"
+     },
+     "elements": [
+      {
+       "id": "bafb26e",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_gap": {
+         "row": "22",
+         "column": "22",
+         "unit": "px",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "css_classes": "narrow"
+       },
+       "elements": [
+        {
+         "id": "f55e988",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Tell us your broker.",
+          "header_size": "h2",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=secondary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "46f28b5",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>We will reply with the closest rack and a measured round trip, so you can decide with a number in front of you.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "e9d67e2",
+       "elType": "widget",
+       "widgetType": "pip-form",
+       "isInner": false,
+       "settings": {
+        "button": "Send my broker details",
+        "done": "The form works. This is a concept site, so nobody will reply. On a real one, support would answer by email."
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "page_settings": []
+}

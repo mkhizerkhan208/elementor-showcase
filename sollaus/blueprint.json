@@ -1,0 +1,9 @@
+{
+ "$schema":"https://playground.wordpress.net/blueprint-schema.json","landingPage":"/","preferredVersions":{"php":"8.3","wp":"latest"},"features":{"networking":true},"login":true,
+ "steps":[
+  {"step":"activatePlugin","pluginPath":"elementor/elementor.php"},
+  {"step":"activateTheme","themeFolderName":"hello-elementor"},
+  {"step":"activatePlugin","pluginPath":"sollaus-core/sollaus-core.php"},
+  {"step":"runPHP","code":"<?php require '/wordpress/wp-load.php'; sollaus_seed(); echo 'seeded';"}
+ ]
+}

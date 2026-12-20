@@ -1,0 +1,890 @@
+{
+ "version": "0.4",
+ "title": "Home",
+ "type": "page",
+ "content": [
+  {
+   "id": "9c261fe",
+   "elType": "widget",
+   "widgetType": "sol-sky",
+   "isInner": false,
+   "settings": {
+    "lat": "Arctic Norway",
+    "kp": {
+     "unit": "px",
+     "size": 4,
+     "sizes": []
+    }
+   },
+   "elements": []
+  },
+  {
+   "id": "3b26fd8",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "8rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "3.2rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hour t-1500 dusk",
+    "_element_id": "top",
+    "min_height": {
+     "unit": "vh",
+     "size": 100,
+     "sizes": []
+    },
+    "flex_justify_content": "flex-end"
+   },
+   "elements": [
+    {
+     "id": "a731bc5",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "The sun left<br>in November.",
+      "header_size": "h1",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=primary"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "78452ee",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "20",
+       "column": "40",
+       "unit": "px",
+       "isLinked": false
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "under",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_align_items": "flex-end",
+      "flex_align_items_mobile": "flex-start",
+      "flex_justify_content": "space-between"
+     },
+     "elements": [
+      {
+       "id": "1229e08",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>It comes back in mid-January. In between, seven glass cabins on an Arctic fjord stay lit. Scroll to spend one night here.</p>",
+        "_css_classes": "lede",
+        "__globals__": {
+         "text_color": "globals/colors?id=text",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "e5b421a",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p class=\"hint\">15:00, the last of the light</p>",
+        "_css_classes": "side",
+        "__globals__": {
+         "text_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "0be66b5",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "7rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "7rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hour t-1720 arrive",
+    "_element_id": "cabin",
+    "min_height": {
+     "unit": "vh",
+     "size": 150,
+     "sizes": []
+    },
+    "flex_justify_content": "center"
+   },
+   "elements": [
+    {
+     "id": "37b753a",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "24",
+       "column": "24",
+       "unit": "px",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "col"
+     },
+     "elements": [
+      {
+       "id": "c0b13af",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Walk towards the light.",
+        "header_size": "h2",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=secondary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "4dfc2c5",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>Each cabin is one room: a bed, a stove, a long bench and a roof you can see straight through. The next cabin is a short walk away, so the snow stays quiet.</p>",
+        "__globals__": {
+         "text_color": "globals/colors?id=text",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "303d1d3",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "7rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "7rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hour t-1900 inside",
+    "_element_id": "",
+    "min_height": {
+     "unit": "vh",
+     "size": 170,
+     "sizes": []
+    },
+    "flex_justify_content": "center"
+   },
+   "elements": [
+    {
+     "id": "c8a9b8d",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "34",
+       "column": "34",
+       "unit": "px",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "col right"
+     },
+     "elements": [
+      {
+       "id": "3a131d7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "One room, three warm things.",
+        "header_size": "h2",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=secondary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "08a3693",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_gap": {
+         "row": "6",
+         "column": "6",
+         "unit": "px",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "css_classes": "fact"
+       },
+       "elements": [
+        {
+         "id": "591711d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "A stove",
+          "header_size": "h3",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=third"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "56a10c9",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Birch logs are stacked by the door. It takes about ten minutes to warm the room, and it burns until morning.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography_typography": "globals/typography?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "0a4f553",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_gap": {
+         "row": "6",
+         "column": "6",
+         "unit": "px",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "css_classes": "fact"
+       },
+       "elements": [
+        {
+         "id": "4824792",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "A heated roof",
+          "header_size": "h3",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=third"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "b92a10f",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>A thin film in the glass melts the snow as it lands, so the sky stays clear above the bed.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography_typography": "globals/typography?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "d657a08",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_gap": {
+         "row": "6",
+         "column": "6",
+         "unit": "px",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "css_classes": "fact"
+       },
+       "elements": [
+        {
+         "id": "3ede1a3",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Dinner in a pot",
+          "header_size": "h3",
+          "__globals__": {
+           "title_color": "globals/colors?id=primary",
+           "typography_typography": "globals/typography?id=third"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "36fd705",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>Cod stew or root vegetables, left on your step at seven. You eat when you want to.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=text",
+           "typography_typography": "globals/typography?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1a7ad52",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "8rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "5rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hour t-2230 lights",
+    "_element_id": "aurora",
+    "min_height": {
+     "unit": "vh",
+     "size": 170,
+     "sizes": []
+    },
+    "flex_justify_content": "space-between"
+   },
+   "elements": [
+    {
+     "id": "1df4070",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "22",
+       "column": "22",
+       "unit": "px",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "col"
+     },
+     "elements": [
+      {
+       "id": "ba14489",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Then the sky starts moving.",
+        "header_size": "h2",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=secondary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "6bdf064",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>Aurora strength is measured on a scale from 0 to 9. Around here, 2 is enough on a clear night. Try it.</p>",
+        "__globals__": {
+         "text_color": "globals/colors?id=text",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "3b16e8f",
+     "elType": "widget",
+     "widgetType": "sol-dial",
+     "isInner": false,
+     "settings": {
+      "label": "Aurora strength",
+      "value": 4,
+      "notes": [
+       {
+        "_id": "c7b1d0b",
+        "from": 0,
+        "text": "Quiet. Stars only, and that is a good night too."
+       },
+       {
+        "_id": "feb0ba2",
+        "from": 2,
+        "text": "A pale band, low in the north."
+       },
+       {
+        "_id": "74dfd9e",
+        "from": 4,
+        "text": "Green curtains overhead. We ring the bell for this."
+       },
+       {
+        "_id": "29ead32",
+        "from": 6,
+        "text": "Purple edges, moving fast. Nobody sleeps."
+       },
+       {
+        "_id": "798d650",
+        "from": 8,
+        "text": "Rare. People see this one in Scotland too."
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "efdd5f1",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "7rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "7rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hour t-0240 stars",
+    "_element_id": "",
+    "min_height": {
+     "unit": "vh",
+     "size": 150,
+     "sizes": []
+    },
+    "flex_justify_content": "center"
+   },
+   "elements": [
+    {
+     "id": "ba20922",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "26",
+       "column": "26",
+       "unit": "px",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "centre",
+      "flex_align_items": "center"
+     },
+     "elements": [
+      {
+       "id": "fc427bf",
+       "elType": "widget",
+       "widgetType": "heading",
+       "isInner": false,
+       "settings": {
+        "title": "Hold still for an hour.",
+        "header_size": "h2",
+        "__globals__": {
+         "title_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=secondary"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "e982603",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>Leave a camera open long enough and the stars draw circles. Press and hold to do it now.</p>",
+        "__globals__": {
+         "text_color": "globals/colors?id=text",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "841d112",
+       "elType": "widget",
+       "widgetType": "sol-expose",
+       "isInner": false,
+       "settings": {
+        "button": "Hold to open the shutter",
+        "done": "Let go to close it"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bd02df4",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "7rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "7rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hour t-0800 days",
+    "_element_id": "days",
+    "min_height": {
+     "unit": "vh",
+     "size": 130,
+     "sizes": []
+    },
+    "flex_justify_content": "center"
+   },
+   "elements": [
+    {
+     "id": "37373dc",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "What people do without a sun.",
+      "header_size": "h2",
+      "_css_classes": "wide",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=secondary"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "3eb2937",
+     "elType": "widget",
+     "widgetType": "sol-days",
+     "isInner": false,
+     "settings": {
+      "rows": [
+       {
+        "_id": "d5956fb",
+        "time": "09:30",
+        "title": "Breakfast in the boathouse",
+        "text": "Coffee, brown cheese, waffles. The only meal everyone eats together."
+       },
+       {
+        "_id": "7a7d081",
+        "time": "11:00",
+        "title": "Two hours of blue light",
+        "text": "The sun stays under the horizon but the snow glows. Bring a camera, or skis."
+       },
+       {
+        "_id": "d9153a2",
+        "time": "14:00",
+        "title": "Sauna, then fjord",
+        "text": "The water is four degrees. There is a ladder and a very warm room next to it."
+       },
+       {
+        "_id": "e7057a1",
+        "time": "17:00",
+        "title": "Nothing at all",
+        "text": "The most booked activity. Bring a long book."
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "15691bb",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "7rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "7rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "section",
+    "css_classes": "hour t-1030 dawn",
+    "_element_id": "stay",
+    "min_height": {
+     "unit": "vh",
+     "size": 120,
+     "sizes": []
+    },
+    "flex_justify_content": "center"
+   },
+   "elements": [
+    {
+     "id": "55d6f7f",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "40",
+       "column": "90",
+       "unit": "px",
+       "isLinked": false
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "split",
+      "flex_direction": "row",
+      "flex_direction_tablet": "column",
+      "flex_align_items": "flex-start"
+     },
+     "elements": [
+      {
+       "id": "3b79b15",
+       "elType": "container",
+       "isInner": true,
+       "settings": {
+        "content_width": "full",
+        "flex_gap": {
+         "row": "22",
+         "column": "22",
+         "unit": "px",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": false
+        },
+        "css_classes": "half"
+       },
+       "elements": [
+        {
+         "id": "59f3e3a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "isInner": false,
+         "settings": {
+          "title": "Stay until it gets light.",
+          "header_size": "h2",
+          "__globals__": {
+           "title_color": "globals/colors?id=night",
+           "typography_typography": "globals/typography?id=secondary"
+          }
+         },
+         "elements": []
+        },
+        {
+         "id": "2dd97ab",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "isInner": false,
+         "settings": {
+          "editor": "<p>We open from 27 November to 15 January. Two nights is the shortest stay, so you get a second chance at a clear sky.</p>",
+          "__globals__": {
+           "text_color": "globals/colors?id=night",
+           "typography_typography": "globals/typography?id=text"
+          }
+         },
+         "elements": []
+        }
+       ]
+      },
+      {
+       "id": "c5b3706",
+       "elType": "widget",
+       "widgetType": "sol-stay",
+       "isInner": false,
+       "settings": {
+        "from": "2026-11-27",
+        "to": "2027-01-15",
+        "min": 2,
+        "button": "Ask for these nights",
+        "done": "The form works. This is a concept site, so nothing is booked. On a real one, the host would reply with which cabins are free."
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "page_settings": []
+}

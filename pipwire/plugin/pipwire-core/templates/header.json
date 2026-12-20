@@ -1,0 +1,118 @@
+{
+ "version": "0.4",
+ "title": "Pipwire header",
+ "type": "container",
+ "content": [
+  {
+   "id": "059cf3d",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "0",
+     "column": "0",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "1.1rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "1.1rem",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "header",
+    "css_classes": "top",
+    "flex_direction": "row",
+    "flex_direction_mobile": "row",
+    "flex_align_items": "center",
+    "flex_justify_content": "space-between"
+   },
+   "elements": [
+    {
+     "id": "50ddebe",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "<a href=\"#main\">Pipwire</a>",
+      "header_size": "div",
+      "_css_classes": "logo",
+      "__globals__": {
+       "title_color": "globals/colors?id=primary",
+       "typography_typography": "globals/typography?id=third"
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "84cdd3f",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "0",
+       "column": "28",
+       "unit": "px",
+       "isLinked": false
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "html_tag": "nav",
+      "css_classes": "nav",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_align_items": "center"
+     },
+     "elements": [
+      {
+       "id": "811c0ef",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p><a href=\"#distance\">Distance</a><a href=\"#server\">The server</a><a href=\"#hours\">Hours</a><a href=\"#plans\">Plans</a></p>",
+        "_css_classes": "links",
+        "__globals__": {
+         "text_color": "globals/colors?id=primary",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "66975ad",
+       "elType": "widget",
+       "widgetType": "button",
+       "isInner": false,
+       "settings": {
+        "text": "Ask about a server",
+        "link": {
+         "url": "#contact",
+         "is_external": "",
+         "nofollow": ""
+        },
+        "_css_classes": "cta",
+        "__globals__": {
+         "button_text_color": "globals/colors?id=salmon",
+         "background_color": "globals/colors?id=primary"
+        }
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "page_settings": []
+}

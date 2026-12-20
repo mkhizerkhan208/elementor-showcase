@@ -1,0 +1,112 @@
+{
+ "version": "0.4",
+ "title": "Pipwire footer",
+ "type": "container",
+ "content": [
+  {
+   "id": "80d4474",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "full",
+    "flex_gap": {
+     "row": "40",
+     "column": "40",
+     "unit": "px",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "custom",
+     "top": "3rem",
+     "right": "clamp(1.15rem, 4vw, 4rem)",
+     "bottom": "0px",
+     "left": "clamp(1.15rem, 4vw, 4rem)",
+     "isLinked": false
+    },
+    "html_tag": "footer",
+    "css_classes": "foot",
+    "background_background": "classic",
+    "__globals__": {
+     "background_color": "globals/colors?id=primary"
+    }
+   },
+   "elements": [
+    {
+     "id": "f069563",
+     "elType": "container",
+     "isInner": true,
+     "settings": {
+      "content_width": "full",
+      "flex_gap": {
+       "row": "20",
+       "column": "40",
+       "unit": "px",
+       "isLinked": false
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      },
+      "css_classes": "foot-row",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_justify_content": "space-between"
+     },
+     "elements": [
+      {
+       "id": "1ef9792",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p>Pipwire is a concept site, designed and built with Elementor by <a href=\"https://axelinksystems.com/work\">Axelink Systems</a>. It is not a real hosting company.</p>",
+        "_css_classes": "foot-note",
+        "__globals__": {
+         "text_color": "globals/colors?id=salmon",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "6044a81",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "isInner": false,
+       "settings": {
+        "editor": "<p><a href=\"#distance\">Distance</a><a href=\"#server\">The server</a><a href=\"#hours\">Hours</a><a href=\"#plans\">Plans</a><a href=\"#contact\">Contact</a></p>",
+        "_css_classes": "links",
+        "__globals__": {
+         "text_color": "globals/colors?id=salmon",
+         "typography_typography": "globals/typography?id=text"
+        }
+       },
+       "elements": []
+      }
+     ]
+    },
+    {
+     "id": "b00a4bb",
+     "elType": "widget",
+     "widgetType": "heading",
+     "isInner": false,
+     "settings": {
+      "title": "Pipwire",
+      "header_size": "div",
+      "_css_classes": "wordmark",
+      "__globals__": {
+       "title_color": "globals/colors?id=salmon",
+       "typography_typography": "globals/typography?id=primary"
+      }
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": []
+}

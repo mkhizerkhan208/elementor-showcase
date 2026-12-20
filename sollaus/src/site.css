@@ -1,0 +1,125 @@
+@font-face{font-family:"Geologica";src:url(font.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--snow:var(--e-global-color-primary,#EEF3FF);--lamp:var(--e-global-color-secondary,#FFC27A);--aur:var(--e-global-color-accent,#7CF5C4);--night:var(--e-global-color-night,#0B1030);--x:clamp(1.15rem,4vw,4rem);--shrp:0}
+html{-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.inside,.days{--shrp:30}.lights{--shrp:60}.stars{--shrp:100}.dawn{--shrp:0}
+body{font-family:"Geologica",Arial,sans-serif;font-weight:300;color:var(--snow);background:var(--night);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body ::selection{background:var(--lamp);color:var(--night)}
+main,.elementor{overflow-x:clip}
+.elementor-widget-text-editor p{margin:0;text-wrap:pretty}
+:where(h1,h2,h3){text-wrap:balance;margin:0}
+/* Geologica has a "sharpness" axis: letters sharpen as the night gets colder. */
+.elementor-heading-title,.clock b{font-variation-settings:"SHRP" var(--shrp)}
+:where(a,button,input,[tabindex]):focus-visible{outline:3px solid var(--lamp);outline-offset:4px}
+.dawn :focus-visible,.foot :focus-visible{outline-color:var(--night)}
+.skip{position:absolute;left:-999px;z-index:99;background:var(--snow);color:var(--night);padding:.8rem 1.2rem}.skip:focus{left:1rem;top:1rem}
+
+.elementor-widget-sol-sky{position:static!important}
+.sky{position:fixed;inset:0 0 auto;height:100vh;height:100lvh;z-index:0;pointer-events:none}
+.sky canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hour.e-con,.foot.e-con{position:relative;z-index:1}
+.clock{position:fixed;z-index:5;--shrp:0;pointer-events:none;right:var(--x);top:50%;transform:translateY(-50%);text-align:right;color:var(--fg,var(--snow));transition:color .5s;line-height:1}
+.clock b{display:block;font-weight:200;font-size:clamp(1.6rem,2.6vw,2.6rem);letter-spacing:-.03em;font-feature-settings:"tnum"}
+.clock span{display:block;margin-top:.5rem;font-size:1rem;font-weight:400}
+
+.top.e-con{position:fixed;inset:0 0 auto;z-index:40;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.admin-bar .top.e-con{top:32px}.top.e-con.hide{transform:translateY(-130%)}
+.logo a{color:var(--fg,var(--snow))!important;text-decoration:none;transition:color .5s}
+.nav.e-con{width:auto!important;flex:0 0 auto}
+.links p{display:flex;flex-wrap:wrap;gap:.4rem 1.9rem}
+.links a{color:inherit;text-decoration:none;font-weight:400;font-size:1rem;padding:.35rem 0;background:linear-gradient(currentColor,currentColor) 0 95%/0 1px no-repeat;transition:background-size .35s,color .5s}
+.top .links a{color:var(--fg,var(--snow))}
+.links a:hover{background-size:100% 1px}
+.cta .elementor-button,.stay button[type=submit]{display:inline-flex;align-items:center;justify-content:center;font:500 1rem/1 "Geologica",sans-serif;min-height:48px;padding:0 1.5rem;border:0;border-radius:99px;background-color:var(--lamp);color:var(--night);cursor:pointer;transition:background-color .25s,transform .25s}
+.cta .elementor-button:hover,.stay button[type=submit]:hover{background-color:#FFD9A8;color:var(--night)}
+.cta .elementor-button:active,.stay button:active{transform:scale(.97)}
+
+.under.e-con{margin-top:2rem}
+.lede p{max-width:33rem}
+.under .side{flex:0 0 auto;width:auto}
+.hint{font-weight:400}
+.col.e-con{max-width:34rem;width:100%}.col.right{align-self:flex-end;margin-right:clamp(0rem,11vw,11rem)}
+.centre.e-con{max-width:46rem;margin-inline:auto;text-align:center}
+.centre p{max-width:30rem;margin-inline:auto!important}
+.fact.e-con{border-top:1px solid rgb(238 243 255/.45);padding-top:1.1rem}
+.days .wide.elementor-widget{width:min(100%,62rem)}
+
+/* dial */
+.dial{display:grid;grid-template-columns:auto 1fr;gap:.4rem 2rem;align-items:end;max-width:52rem}
+.dial output{font-size:clamp(6rem,15vw,15rem);font-weight:100;letter-spacing:-.07em;line-height:.78;grid-row:1/3;min-width:1.55ch;font-variation-settings:"SHRP" 100}
+.dial label{display:grid;gap:.2rem;grid-column:2;font-weight:400}
+.dial p{grid-column:2;margin:0;font-size:clamp(1.08rem,1.3vw,1.3rem);min-height:3.1em;line-height:1.5}
+.dial input{appearance:none;-webkit-appearance:none;width:100%;height:48px;padding:0;border:0;cursor:grab;background:none;position:relative;z-index:1}
+.dial label{position:relative}.dial label::after{content:"";position:absolute;left:0;right:0;bottom:22px;height:4px;background:linear-gradient(90deg,#7CF5C4,#B98BFF)}
+.dial input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--snow)}
+.dial input::-moz-range-thumb{width:34px;height:34px;border:0;border-radius:50%;background:var(--snow)}
+
+/* shutter */
+.shutter{position:relative;width:172px;height:172px;border-radius:50%;border:0;background:none;color:var(--snow);font:400 1rem/1.35 "Geologica",sans-serif;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:transform .4s}
+.shutter:hover,.shutter:focus,.shutter.held{background:none;color:var(--snow)}
+.shutter span{display:block;max-width:7.2rem;margin:auto;white-space:normal}
+.shutter svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.shutter circle{fill:none;stroke:rgb(238 243 255/.5);stroke-width:1}
+.shutter .arc{stroke:var(--lamp);stroke-width:3;stroke-dasharray:calc(var(--k,0)*100) 100}
+.shutter.held{transform:scale(1.06)}
+
+/* day plan */
+.plan{list-style:none;margin:clamp(2.5rem,6vw,5rem) 0 0;padding:0}
+.plan li{display:grid;grid-template-columns:minmax(6rem,1fr) 3fr 3fr;gap:.4rem 2rem;align-items:baseline;padding:1.5rem 0;border-top:1px solid rgb(238 243 255/.45)}
+.plan time{font-weight:400;font-size:1.05rem}
+.plan h3{font-size:clamp(1.5rem,2.3vw,2.3rem);font-weight:300;letter-spacing:-.02em;line-height:1.15;color:inherit}
+.plan p{margin:0;font-size:clamp(1.05rem,1.2vw,1.2rem);line-height:1.5}
+
+/* stay */
+.dawn.e-con{color:var(--night)}
+.half.e-con{flex:0 1 38%;width:auto}.split>.elementor-widget-sol-stay{flex:1 1 55%;width:100%}
+.stay{display:grid;gap:1.5rem;color:var(--night);background:rgb(255 247 244/.95);padding:clamp(1.3rem,2.8vw,2.4rem);border-radius:22px}
+.stay fieldset{border:0;margin:0;padding:0;min-width:0}.stay legend{font-weight:500;font-size:1.15rem;margin-bottom:1rem;padding:0}
+.moons{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.moon{position:relative;min-height:58px;align-content:center;gap:5px;min-width:0;border:0;background:none;padding:0;border-radius:10px;cursor:pointer;display:grid;place-items:center;color:var(--night);transition:background-color .2s}
+.moon:hover,.moon:focus{background:rgb(11 16 48/.1);color:var(--night)}
+.moon svg{width:24px;height:24px;display:block}
+.moon.in{background:#FFC27A}.moon.end{background:var(--night)}
+.moon.end .dk{fill:#39416f}
+.moon i{font-style:normal;font-size:.85rem;font-weight:500;line-height:1}
+.moon.end i{color:var(--snow)}
+.picked{margin:0;font-weight:400;min-height:3em;line-height:1.5}
+.stay .row{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+.stay label{display:grid;gap:.25rem;font-weight:500}
+.stay input:not([type=hidden]):not(.hp){width:100%;font:400 1.1rem/1.4 "Geologica",sans-serif;color:var(--night);background:none;border:0;border-bottom:1.5px solid var(--night);border-radius:0;padding:.55rem 0;min-height:48px}
+.stay [aria-invalid=true]{border-color:#A8123A!important}
+.hp{position:absolute;left:-9999px;width:1px}
+.stay button[type=submit]{justify-self:start;background-color:var(--night);color:var(--snow);min-height:54px}
+.stay button[type=submit]:hover{background-color:#27306b;color:#fff}
+.stay button[disabled]{opacity:.6}
+.ask-msg{margin:0;font-weight:500;min-height:1.5em}.ask-msg.err{color:#A8123A}
+.foot-note{max-width:38rem;font-weight:400}.foot-note a{color:inherit;text-decoration:underline}
+.foot .elementor-widget{width:auto}
+
+.no-gl .sky{background:linear-gradient(#141b4a,#4a4f93 60%,#d99a9c)}
+@media(max-width:1024px){.split.e-con>*{width:100%!important;flex:none!important}.col.right{margin-right:0}}
+@media(max-width:767px){
+ .admin-bar .top.e-con{top:46px}.top .links{display:none}
+ .clock{top:auto;bottom:1rem;right:var(--x);transform:none}.clock span{display:none}
+ .hint{display:none}.col.right{align-self:flex-start}
+ .dial{grid-template-columns:1fr}.dial output{grid-row:auto;font-size:7.5rem}.dial label,.dial p{grid-column:1}
+ .plan li{grid-template-columns:1fr}
+ .moons{grid-template-columns:repeat(7,1fr)}.stay .row{grid-template-columns:1fr}.stay button[type=submit]{justify-self:stretch}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+
+.moon[disabled]{opacity:.28;cursor:default}
+.inside.e-con::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(52% 50% at 72% 50%,rgb(11 16 48/.84) 35%,rgb(11 16 48/0));opacity:1;border:0;width:auto;height:auto;display:block}
+@media(min-width:1025px){.plan,.split.e-con{padding-right:9.5rem!important}}
+@media(max-width:1024px){.inside.e-con::before{background:linear-gradient(rgb(11 16 48/0),rgb(11 16 48/.66) 22% 78%,rgb(11 16 48/0))}.clock{top:auto;bottom:1rem;transform:none}.clock span{display:none}.clock b{background:rgb(11 16 48/.62);color:var(--snow);padding:.5rem .8rem;border-radius:99px;font-size:1.25rem;font-weight:400}}
+.days.e-con::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(rgb(11 16 48/0),rgb(11 16 48/.45) 25% 75%,rgb(11 16 48/0));border:0;width:auto;height:auto;display:block}
+@media(max-width:1024px){.is-day .clock{opacity:0}}
+@media(max-width:767px){.arrive.e-con{justify-content:flex-start!important}.arrive .col{margin-top:62vh}}
+.shutter span{text-wrap:balance}.stars .elementor-widget-heading,.stars .elementor-widget-text-editor{transition:opacity .7s}.exposing .stars .elementor-widget-heading,.exposing .stars .elementor-widget-text-editor{opacity:0}
+.logo a{display:inline-block;padding:.45rem 0}
+@media(max-width:1024px){.clock b{background:#0B1030}}
+@media(max-width:767px){.lights.e-con{min-height:125vh!important}}
+.elementor-widget-sol-dial{position:relative}
+.elementor-widget-sol-dial::before{content:"";position:absolute;z-index:-1;inset:-7rem -6rem -7rem calc(var(--x)*-1);background:radial-gradient(50% 50% at 42% 50%,rgb(11 16 48/.82) 45%,rgb(11 16 48/0));pointer-events:none}
+@media(max-width:767px){.elementor-widget-sol-dial::before{inset:-5rem calc(var(--x)*-1);background:linear-gradient(rgb(11 16 48/0),rgb(11 16 48/.72) 28% 78%,rgb(11 16 48/0))}}
+@media(min-width:1025px){body:not(.is-day) .clock::before{content:"";position:absolute;z-index:-1;inset:-11rem calc(var(--x)*-1) -11rem -9rem;background:radial-gradient(100% 50% at 100% 50%,rgb(11 16 48/.72),rgb(11 16 48/.5) 40%,rgb(11 16 48/0))}}
